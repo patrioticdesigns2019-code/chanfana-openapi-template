@@ -1,13 +1,14 @@
 ---
 name: youtube
-description: Plan, script, title, describe and review YouTube videos and Shorts for the Patriotic Designs channel (custom CNC badges, seals, wood flags, challenge coin holders and HDU signs). Use when the user asks for video ideas, a Short, a script or hook, titles, thumbnails, descriptions, hashtags, an upload checklist, a content plan, or how their channel is doing.
+description: Plan, script, title, describe and review YouTube videos and Shorts for the Patriotic Designs channel (custom CNC badges, seals, wood flags, challenge coin holders and HDU signs), plus tactical, firearms and range content. Use when the user asks for video ideas, a Short, a script or hook, titles, thumbnails, descriptions, hashtags, an upload checklist, a content plan, or how their channel is doing.
 ---
 
 # YouTube for Patriotic Designs
 
 Channel: Patriotic Designs, `@PatrioticDesigns-qm6rx` (ID `UCA36vOkMdu-86-PgyWGju8g`).
 The shop makes custom CNC work: law enforcement badges and seals, wood flags,
-challenge coin holders, and HDU signs.
+challenge coin holders, and HDU signs. The user also wants tactical and gun
+content.
 
 Goal: get the work in front of people who would order a piece, such as officers,
 departments, military, veterans, their families, and businesses that need signs.
@@ -67,6 +68,40 @@ retention need the channel connected to vidIQ first.
 From each build, aim for three Shorts: the reveal, one process step, and one
 answer to a question customers ask. For a longer video, use the full build.
 
+## Tactical and gun content
+
+The user also has an older channel, The Monkey (`@TacticalMonkies`), with a
+joking tone. If it is unclear which channel a video is for, ask. Suggest shop
+work with a tactical theme for Patriotic Designs, and range, gear or comedy
+videos for The Monkey, so each audience knows what to expect.
+
+Ideas:
+- **Shop crossover:** range signs, unit plaques, patch and coin displays, and
+  decorative wall art for a gun room.
+- **Basics explained:** what MOA means, zeroing an optic, reading a target.
+- **Gear:** honest reviews of optics, slings, bags, cases, eye and ear protection.
+- **Range day:** drills, before-and-after groups, lessons learned.
+- **Training:** what a class was like and who it suits.
+
+### YouTube firearms rules
+
+Rules change. Before finalizing a gun video, check YouTube's current firearms
+policy in YouTube Help; if it can't be opened, say it was not checked. Treat
+these as hard stops:
+- No selling guns or restricted accessories, and no links to sites that sell
+  them. This includes descriptions, pinned comments and the channel profile.
+- No instructions for making guns, ammunition, suppressors or magazines, for
+  converting a gun to automatic fire, or for defeating safety devices. In a CNC
+  shop, never show gun parts being machined.
+- No holding or handling a gun on a live stream.
+- Expect possible age limits or reduced ads even when a video is allowed.
+
+Safety on camera: say the gun was checked and is unloaded for tabletop shots,
+keep the muzzle in a safe direction and finger off the trigger, wear eye and ear
+protection at the range, and never point a gun at a person or the camera
+operator. Follow local law and range filming rules. No threats, and no jokes
+about shooting people.
+
 ## Short script
 
 Aim for 15 to 30 seconds. Return this table, filled in for the actual piece:
@@ -124,6 +159,7 @@ light, four words or fewer. For Shorts, choose the reveal frame.
 - [ ] No private names, badge numbers, addresses or faces
 - [ ] Finished piece or best cut appears in the first 2 seconds
 - [ ] Makes sense with the sound off
+- [ ] Gun videos: current YouTube policy checked, no sales links, safe handling
 - [ ] Music is licensed for business use
 - [ ] No TikTok watermark; upload the original file
 - [ ] Title names the object
